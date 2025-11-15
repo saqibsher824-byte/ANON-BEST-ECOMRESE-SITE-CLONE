@@ -1,0 +1,500 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* repitition---------------- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.container1 {
+    margin: 0% auto;
+    width: 80vw;
+
+}
+
+.bg-font {
+    font-size: 16px;
+    color: #888888;
+    background: #ece9e9;
+    padding: 5px;
+
+}
+a{
+    cursor: pointer;
+}
+
+input::placeholder {
+    text-transform: capitalize !important;
+}
+
+.start-100 {
+    left: 84% !important;
+}
+
+.form-control:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    /* border: 2px solid black !important; */
+}
+
+/* repitition---------------- */
+
+
+/* navbar------------------ */
+/* btn */
+.top-btn {
+    color: #888888;
+}
+
+/* icons */
+.bg-font {
+    font-size: 16px;
+    color: #888888;
+    background: #ece9e9;
+    padding: 5px;
+
+}
+
+.bg-font:hover {
+    background-color: rgb(255, 143, 156);
+    color: white;
+}
+
+.bg-font1 {
+    font-size: 16px;
+    color: #888888;
+    background: #ffffff;
+    padding: 5px;
+
+}
+
+.bg-font1:hover {
+    color: rgb(255, 143, 156);
+    transition: all .4s ease-in-out;
+
+}
+
+.bg-font2 {
+    color: #807e7e;
+    ;
+
+
+}
+
+.bg-font2:hover {
+    color: rgb(255, 143, 156);
+    transition: all .4s ease-in-out;
+
+}
+
+.hover-link {
+    position: relative;
+    text-decoration: none;
+}
+
+.hover-link:hover {
+    color: rgb(255, 143, 156) !important;
+}
+
+.nav-item a::after {
+
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    /* space below text */
+    width: 0;
+    height: 2px;
+    background: #ff4d6d;
+    /* underline color */
+
+    transition: all 0.3s ease;
+
+}
+
+.hover-link:hover::after {
+    width: 100%;
+    /* animate underline */
+}
+
+/* navbar------------------ */
+/* main--------------------------- */
+/* -------------------------------------hero section */
+
+/* hover effect1*/
+
+.dp-menu {
+    position: absolute;
+    width: 88vw;
+    border-radius: 20px;
+    height: 60vh;
+    left: -115px;
+    z-index: 200;
+    background-color: white;
+    box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.603);
+    visibility: hidden;
+    opacity: 0;
+}
+
+.nav-item:hover .dp-menu {
+    visibility: visible;
+    opacity: 1;
+    transition: all .5s ease-in-out;
+}
+
+
+/* hover effect2 */
+.nav-item:hover ul {
+
+    opacity: 1 !important;
+    visibility: visible !important;
+
+    transition: all .5s ease;
+
+}
+
+.menu {
+    position: absolute;
+    z-index: 100;
+    width: 200px;
+    top: 59px;
+
+}
+
+.menu ul {
+    height: 200px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+ul li {
+    list-style: none;
+    padding: 6px 0;
+
+
+}
+
+.menu ul li a {
+    color: #888888;
+    text-decoration: none;
+}
+
+.menu ul li a:hover {
+    color: #ff4d6d;
+    transition: all .4s ease;
+    text-decoration: none;
+}
+
+/* hover effect */
+.hero-section {
+    margin: 0 auto;
+    width: 90%;
+    height: 60vh;
+    background-image: url("images/banner-1.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 20px;
+}
+
+.hero-section1 {
+    margin: 0 auto;
+    width: 90%;
+    height: 60vh;
+    background-image: url("images/banner-2.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 20px;
+}
+
+.hero-section2 {
+    margin: 0 auto;
+    width: 90%;
+    height: 60vh;
+    background-image: url("images/banner-3.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border-radius: 20px;
+}
+
+.hero-box {
+    width: 30vw;
+    height: 100%;
+    margin: auto 10%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+
+}
+
+.btn-1 {
+    width: 120px;
+    background-color: #ff4d6eb4;
+    color: white;
+}
+
+.btn-1:hover {
+    background-color: black;
+    color: white;
+    transition: all .5s;
+}
+
+/* -------------------------------------hero section */
+
+/* sticky section */
+.left {
+    width: 20vw;
+}
+
+.insert::before {
+    content: "Category";
+    font-size: 20px;
+    font-weight: bolder;
+    position: relative;
+    left: 20px;
+    z-index: 100;
+    top: -12px;
+}
+
+.static {
+    position: sticky;
+    top: 30px;
+}
+
+.p {
+    position: relative;
+    
+}
+.n{
+    
+position: relative;
+}
+
+/* sticky section */
+
+/* main--------------------------- */
+.pad{
+    padding: 10px;
+    background-color: rgb(235, 231, 231);
+
+}
+.pad:hover{
+    color: rgb(235, 231, 231);
+    background: #000;
+    transition: all .4s ease;
+}
+.icons {
+     visibility: hidden;
+    opacity: 0; 
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.l:hover .icons {
+    opacity: 1;
+    visibility: visible;
+    z-index: 9999;
+    /* position: relative; */
+}
+
+/* images  */
+.a0:hover {
+    color: #444343 !important;
+}
+
+.a1:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/jacket-2.jpg);
+}
+.a2:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/shirt-2.jpg);
+}
+.a3:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/jacket-6.jpg);
+}
+.a4:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/clothes-4.jpg);
+}
+.a5:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/shoe-2_1.jpg);
+}
+.a6:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/watch-4.jpg);
+}
+.a7:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/watch-2.jpg);
+}
+.a8:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/party-wear-2.jpg);
+}
+.a9:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/jacket-2.jpg);
+}
+.a10:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/sports-4.jpg);
+}
+.a11:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/shoe-1_1.jpg);
+}
+.a12:hover {
+    transition: all 1s ease;
+    transform: scale(1.1);
+    content: url(images/products/shorts-2.jpg);
+}
+.a1,.a2,
+.a3,
+.a4,
+.a5,
+.a6,
+.a7,
+.a8,
+.a9,
+.a10,
+.a11,
+.a12{
+    transition: all 1s ease;
+}
+.ban{
+    width: 50%;
+    height: 60vh;
+    background-image: url(images/cta-banner.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+
+.v:hover{
+    color: #777373!important;
+}
+.t li a{
+    color: #8a8989;
+    text-decoration: none;
+}
+
+.t li{
+    list-style: none;
+}
+.t li a:hover{
+    color: #ff4d6eb4;
+}
+.t p{
+    position: relative;
+}
+
+.t p::after {
+
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    
+    /* space below text */
+    width: 40%;
+    height: 1px;
+    background: #ff4d6d!important;
+    /* underline color */
+    z-index: 1000;
+    color: #ece9e9;
+    transition: all 0.3s ease;
+
+}
+.n{
+    opacity: .3;
+
+}
+.n:hover{
+    opacity: 1;
+    transition: .3s ease-in;
+}
+.p{
+    opacity: .3;
+}
+.p:hover{
+    opacity: 1;
+        transition: .3s ease-in;
+}
+.te{
+    white-space: nowrap;
+    text-overflow: ellipsis;
+
+}
+.toggler{
+    opacity: 0;
+}
+@media (max-width: 992px) {
+  .open{
+    /* visibility: hidden;  */
+    position: relative;
+  }
+  .input-group{
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  .topbtn{
+   display: none;
+  }
+  .i{
+      display: none!important;
+    }
+    .ti{
+        display: flex;
+        flex-wrap: wrap;
+    }
+   .toggler {
+       opacity: 1;
+       background-color: #ff4d6d;
+       color: white;
+       padding: 10px;
+       border-radius: 5px;
+   }
+}
+@media (max-width: 768px) {
+    .t1{
+        display: flex;
+        flex-direction:column-reverse!important ;
+    }
+    .ban{
+        width: 100%;
+    }
+}
